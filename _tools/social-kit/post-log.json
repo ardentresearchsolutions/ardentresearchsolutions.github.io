@@ -1,5 +1,5 @@
 {
- "last_x_post": "2026-12-10",
+ "last_x_post": "2026-12-17",
  "posts": [
   {
    "date": "2026-09-25",
@@ -434,6 +434,42 @@
    "gbp": true,
    "linkedin_planned": "2026-12-08",
    "linkedin_img": "2026-12-08-arbitration-institution.jpg"
+  },
+  {
+   "date": "2026-12-11",
+   "img": "2026-12-11-data-centre-prize.jpg",
+   "publication": "Idle Currents",
+   "category": "ARS Special Report",
+   "x": true,
+   "x_date": "2026-12-11",
+   "fact": "ARS Special Report chart: a 1,000 MW data centre campus contracted at a delivered 8 to 10 US cents would carry between Rs 46 billion and Rs 91 billion a year toward capacity charges, reducing every other consumer’s tariff by Rs 0.36 to Rs 0.72 per unit, with no subsidy and no new generation.",
+   "gbp": true,
+   "linkedin_planned": "2026-12-11",
+   "linkedin_img": "2026-12-11-data-centre-prize.jpg"
+  },
+  {
+   "date": "2026-12-14",
+   "img": "2026-12-14-real-living-standards.jpg",
+   "publication": "Twice the Rupees, Less on the Plate",
+   "category": "ARS Data Brief",
+   "x": true,
+   "x_date": "2026-12-14",
+   "fact": "ARS Data Brief chart: after inflation, household income fell by about 12% and household consumption by about 5% between HIES 2018-19 and 2024-25; real income per person fell by about 8% and real consumption per person by about 1%.",
+   "gbp": true,
+   "linkedin_planned": "2026-12-14",
+   "linkedin_img": "2026-12-14-real-living-standards.jpg"
+  },
+  {
+   "date": "2026-12-17",
+   "img": "2026-12-17-prescription-cost.jpg",
+   "publication": "Pharmacoeconomics: Who Paid for Pakistan’s Medicine Deregulation?",
+   "category": "ARS Data Brief",
+   "x": true,
+   "x_date": "2026-12-17",
+   "fact": "ARS Data Brief graphic: a common regimen of six medicines for diabetes, blood pressure and cholesterol costs Rs 1,904 more each month when the doctor prescribes original brands rather than the cheapest generics, about 17 days’ wages a year for a low paid worker.",
+   "gbp": true,
+   "linkedin_planned": "2026-12-17",
+   "linkedin_img": "2026-12-17-prescription-cost.jpg"
   }
  ],
  "author_card_campaign": {
