@@ -1,5 +1,5 @@
 {
- "last_x_post": "2026-12-17",
+ "last_x_post": "2026-12-23",
  "posts": [
   {
    "date": "2026-09-25",
@@ -470,6 +470,28 @@
    "gbp": true,
    "linkedin_planned": "2026-12-17",
    "linkedin_img": "2026-12-17-prescription-cost.jpg"
+  },
+  {
+   "date": "2026-12-20",
+   "img": "2026-12-20-selective-54.jpg",
+   "publication": "Pakistan as China’s Next Manufacturing Base",
+   "category": "ARS Policy Brief",
+   "x": true,
+   "x_date": "2026-12-20",
+   "fact": "ARS Policy Brief chart: Pakistan scores 54 out of 100, rated selective, as a China+1 manufacturing base across twelve weighted dimensions; indicators that would help move the rating to strong include a sustained industrial electricity tariff at or below 9 US cents per kWh, two consecutive years of export growth and net FDI above 1% of GDP.",
+   "gbp": false
+  },
+  {
+   "date": "2026-12-23",
+   "img": "2026-12-23-poverty-demand.jpg",
+   "publication": "The Institutional Cost of Building a Technology Business",
+   "category": "ARS Insight",
+   "x": true,
+   "x_date": "2026-12-23",
+   "fact": "ARS Insight graphic: the World Bank projects that national poverty rose to 25.3% in FY2024, after the pandemic, floods and record inflation eroded the discretionary spending on which consumer platforms depend.",
+   "slot": "X only (no Metricool post)",
+   "linkedin_planned": "2026-12-23",
+   "linkedin_img": "2026-12-23-poverty-demand.jpg"
   }
  ],
  "author_card_campaign": {
